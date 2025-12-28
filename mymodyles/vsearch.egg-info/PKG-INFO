@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: vsearch
+Version: 1.0
+Summary: The Head First Python Search Tool
+Home-page: headfirstlabs.com
+Author: HF Python 2e
+Author-email: hfpy2e@gmail.com
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: summary
